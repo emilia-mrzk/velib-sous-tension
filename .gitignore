@@ -1,0 +1,21 @@
+# Données Vélib'
+*.csv
+*.csv.gz
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environnements virtuels
+venv/
+.venv/
+
+# Fichiers temporaires
+*.tmp
+*.log
+
+# Windows
+Thumbs.db
